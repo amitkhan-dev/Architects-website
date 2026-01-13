@@ -6,3 +6,59 @@
   font-optical-sizing: auto;
   font-style: normal;
 }
+
+/* shared style */
+.display-flex {
+  display: flex;
+}
+
+.text-gray02 {
+  color: #424242;
+}
+
+.text-gray03 {
+  color: #727272;
+}
+
+.bg-light {
+  background-color: rgba(255, 144, 14, 0.1);
+}
+
+
+/* header style */
+
+
+/* navbar style */
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 3em;
+}
+
+.nav-item {
+  list-style: none;
+  margin-left: 30px;
+}
+
+.nav-links {
+  font-weight: 500px;
+  font-family: 18px;
+
+  
+  
+}
+
+.nav-link {
+  text-decoration: none;
+}
+
+.navbar, .banner {
+  max-width: 1440px;
+  margin: 0 auto;
+
+}
+
