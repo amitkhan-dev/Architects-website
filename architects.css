@@ -20,6 +20,15 @@
   color: #727272;
 }
 
+.btn-primary {
+  background-color: #FF900E;
+  color: white;
+  padding: 20px 25px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+}
 .bg-light {
   background-color: rgba(255, 144, 14, 0.1);
 }
@@ -60,5 +69,36 @@
   max-width: 1440px;
   margin: 0 auto;
 
+}
+
+.banner-content {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 50px;
+}
+.banner-title {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.banner-info {
+  font-size: 1rem;
+  font-weight: 400;
+
+}
+.banner-img {
+  width: 100%;
+  margin-bottom: 45px;
+}
+
+/* Responsive  @media query */
+
+@media screen and (max-width:576px) {
+
+  .navbar, .nav-links {
+    flex-direction: column;
+  }
+  
 }
 
